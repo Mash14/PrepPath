@@ -1,16 +1,15 @@
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
 :root {
-  --bg:        #17171A;
+  --bg:        #0e0e0f;
   --surface:   #1F1F23;
   --surface-2: #26262B;
   --text:      #F2F1ED;
   --muted:     #dcdbe6;
-  --coral:     #7C6FFF;
+  --coral:     #5548e6;
   --coral-dim: rgba(124,111,255,0.14);
-  /* --green:     #8FA394;  */
   --green:     #2ECC8F;
-  --blue:      #8C8BA8;
+  --blue:      #6461a5;
   --radius:    10px;
   --radius-lg: 14px;
   --max-width: 1080px;
