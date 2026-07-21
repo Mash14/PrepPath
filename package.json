@@ -1,0 +1,13 @@
+{
+  "name": "preppath",
+  "version": "1.0.0",
+  "description": "AI-powered tailored interview prep and resume coach",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "dotenv": "^16.4.5"
+  }
+}
