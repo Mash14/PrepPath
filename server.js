@@ -1,6 +1,4 @@
 // ============================================
-// server.js — Plain local server (no Vercel needed)
-//
 // Serves the static site AND runs the /api/analyze
 // relay to Claude, reading your key from .env.
 //
