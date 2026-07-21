@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PrepPath — Tailored Interview Prep</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/home.css" />
+</head>
+<body>
+
+  <header>
+    <div class="logo"><a href="index.html">Prep<span>Path</span></a></div>
+    <nav>
+      <a href="index.html">Prepare</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="hero-eyebrow">For Job Seekers</p>
+      <h1>Walk into every interview <span>prepared</span></h1>
+      <p>Paste your resume and the job description. Get tailored interview questions, honest resume feedback, and a rewritten resume — all in one pass.</p>
+    </section>
+
+    <!-- STAGE 1: INPUT -->
+    <section class="stage" id="stage-input">
+      <div class="input-grid">
+
+        <div class="input-card card" data-field="jd">
+          <h3>Job Description</h3>
+          <textarea id="jdText" placeholder="Paste the full job description here..."></textarea>
+        </div>
+
+        <div class="input-card card" data-field="resume">
+          <h3>Your Resume</h3>
+          <textarea id="resumeText" placeholder="Paste your resume text here..."></textarea>
+        </div>
+
+      </div>
+
+      <div class="analyze-cta">
+        <button class="analyze-btn" id="analyzeBtn" onclick="runAnalysis()">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><path d="M13 2 3 14h9l-1 8 10-12h-9z"/></svg>
+          Analyze &amp; Prepare Me
+        </button>
+      </div>
+      <p class="loading-note" id="loadingNote">Reading your resume and the role, then building your prep set — this takes a moment.</p>
+      <div class="error-bar" id="errorBar"></div>
+    </section>
+
+    <!-- STAGE 2: RESULTS + embedded practice -->
+    <section class="stage" id="stage-results" hidden>
+
+      <p class="results-greeting" id="resultsGreeting"></p>
+      <p class="results-role" id="resultsRole"></p>
+
+      <p class="section-label">General Questions</p>
+      <div id="generalQuestions"></div>
+
+      <p class="section-label">Tailored to You</p>
+      <div id="tailoredQuestions"></div>
+
+      <p class="section-label">Resume Suggestions</p>
+      <div id="resumeSuggestions"></div>
+
+      <p class="section-label">Updated Resume</p>
+      <div class="resume-box card" id="updatedResumeBox"></div>
+      <button class="copy-resume-btn" id="copyResumeBtn" onclick="copyResume()">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+        Copy updated resume
+      </button>
+      <br/>
+      <button class="start-over-btn" onclick="startOver()">Start over with a different role</button>
+
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>PrepPath</strong> is an AI tool to help you prepare. Practice, but always answer in your own words in the real interview.</p>
+    <div class="footer-links">
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </footer>
+
+  <script src="js/prompts.js"></script>
+  <script src="js/analyze.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
